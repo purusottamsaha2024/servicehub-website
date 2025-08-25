@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServiceHub - Multi-Vendor Service Booking Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tools"></i>
+                <span>ServiceHub</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#vendors">Vendors</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#login" class="btn-login">Login</a></li>
+                <li><a href="#register" class="btn-register">Register</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Animated Background Elements -->
+        <div class="hero-bg-animation">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+            <div class="floating-shape shape-5"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+                <div class="hero-badge animate__animated animate__fadeInDown animate__delay-1s">
+                    <i class="fas fa-star"></i>
+                    <span>Trusted by 10,000+ Customers</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">Find & Book the Best</span>
+                    <span class="title-line highlight">Auto Services</span>
+                    <span class="title-line">in South Australia</span>
+                </h1>
+                
+                <p class="hero-description animate__animated animate__fadeInUp animate__delay-2s">
+                    Connect with trusted vendors for auto wash, auto service, and more. 
+                    Book deals, get great prices, and enjoy quality service.
+                </p>
+                
+                <div class="hero-buttons animate__animated animate__fadeInUp animate__delay-3s">
+                    <a href="#services" class="btn-primary btn-glow">
+                        <span>Explore Services</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#register" class="btn-secondary btn-outline">
+                        <span>Become a Vendor</span>
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                </div>
+                
+                <div class="hero-stats animate__animated animate__fadeInUp animate__delay-4s">
+                    <div class="stat" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="stat-icon">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <span class="stat-number" data-count="500">0</span>
+                        <span class="stat-label">Vendors</span>
+                    </div>
+                    <div class="stat" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <span class="stat-number" data-count="10000">0</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat" data-aos="zoom-in" data-aos-delay="900">
+                        <div class="stat-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <span class="stat-number" data-count="50">0</span>
+                        <span class="stat-label">Service Categories</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image-container" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="400">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600" alt="Auto Services" class="hero-image">
+                    <div class="image-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Watch Demo</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Floating Cards -->
+                <div class="floating-card card-1 animate__animated animate__bounceIn animate__delay-2s">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Verified Vendor</span>
+                </div>
+                <div class="floating-card card-2 animate__animated animate__bounceIn animate__delay-3s">
+                    <i class="fas fa-clock"></i>
+                    <span>24/7 Support</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator animate__animated animate__fadeIn animate__delay-5s">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up" data-aos-duration="800">
+                <div class="section-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Our Services</span>
+                </div>
+                <h2>Services We Offer</h2>
+                <p>Comprehensive auto services across South Australia</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-car-wash"></i>
+                    </div>
+                    <h3>Auto Wash & Detailing</h3>
+                    <p>Professional car washing, detailing, and interior cleaning services</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Exterior Wash</span>
+                        <span class="feature-tag">Interior Cleaning</span>
+                        <span class="feature-tag">Waxing</span>
+                    </div>
+                    <div class="service-action">
+                        <a href="#" class="learn-more">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Auto Service & Repair</h3>
+                    <p>Complete automotive maintenance, repairs, and diagnostics</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Oil Change</span>
+                        <span class="feature-tag">Brake Service</span>
+                        <span class="feature-tag">Engine Repair</span>
+                    </div>
+                    <div class="service-action">
+                        <a href="#" class="learn-more">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-tire"></i>
+                    </div>
+                    <h3>Tire Services</h3>
+                    <p>Tire fitting, balancing, alignment, and puncture repairs</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Tire Fitting</span>
+                        <span class="feature-tag">Wheel Alignment</span>
+                        <span class="feature-tag">Puncture Repair</span>
+                    </div>
+                    <div class="service-action">
+                        <a href="#" class="learn-more">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <div class="icon-bg"></div>
+                        <i class="fas fa-gas-pump"></i>
+                    </div>
+                    <h3>Fuel & LPG Services</h3>
+                    <p>Fuel supply, LPG conversions, and fuel system maintenance</p>
+                    <div class="service-features">
+                        <span class="feature-tag">Fuel Supply</span>
+                        <span class="feature-tag">LPG Conversion</span>
+                        <span class="feature-tag">System Maintenance</span>
+                    </div>
+                    <div class="service-action">
+                        <a href="#" class="learn-more">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service Stats -->
+            <div class="service-stats" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4>24/7 Support</h4>
+                        <p>Round the clock assistance</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4>100% Secure</h4>
+                        <p>Safe & protected transactions</p>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-content">
+                        <h4>Quality Assured</h4>
+                        <p>Verified service providers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Simple steps to get the service you need</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Find Services</h3>
+                    <p>Browse through our extensive list of verified vendors and services in your area</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>Choose Deals</h3>
+                    <p>Select from daily deals and special offers (limited to 3 deals per vendor per day)</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Book & Pay</h3>
+                    <p>Book your preferred time slot and pay directly to the vendor for the best service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vendors Section -->
+    <section id="vendors" class="vendors">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Vendors</h2>
+                <p>Trusted service providers across South Australia</p>
+            </div>
+            <div class="vendors-grid">
+                <div class="vendor-card">
+                    <div class="vendor-header">
+                        <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=300" alt="Premium Auto Wash">
+                        <div class="vendor-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                    <div class="vendor-info">
+                        <h3>Premium Auto Wash</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Adelaide CBD</p>
+                        <p><i class="fas fa-clock"></i> Open 7AM - 7PM</p>
+                        <div class="vendor-services">
+                            <span>Car Wash</span>
+                            <span>Detailing</span>
+                            <span>Waxing</span>
+                        </div>
+                        <div class="vendor-deals">
+                            <h4>Today's Deals (3/3)</h4>
+                            <div class="deal">
+                                <span class="deal-name">Premium Wash</span>
+                                <span class="deal-price">$25</span>
+                            </div>
+                            <div class="deal">
+                                <span class="deal-name">Interior Detail</span>
+                                <span class="deal-price">$45</span>
+                            </div>
+                            <div class="deal">
+                                <span class="deal-name">Full Detail</span>
+                                <span class="deal-price">$85</span>
+                            </div>
+                        </div>
+                        <button class="btn-book">Book Now</button>
+                    </div>
+                </div>
+                <div class="vendor-card">
+                    <div class="vendor-header">
+                        <img src="https://images.unsplash.com/photo-1486006920555-c77dcf18193c?w=300" alt="Expert Auto Service">
+                        <div class="vendor-rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                    </div>
+                    <div class="vendor-info">
+                        <h3>Expert Auto Service</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> North Adelaide</p>
+                        <p><i class="fas fa-clock"></i> Open 8AM - 6PM</p>
+                        <div class="vendor-services">
+                            <span>Oil Change</span>
+                            <span>Brake Service</span>
+                            <span>Engine Repair</span>
+                        </div>
+                        <div class="vendor-deals">
+                            <h4>Today's Deals (2/3)</h4>
+                            <div class="deal">
+                                <span class="deal-name">Oil Change</span>
+                                <span class="deal-price">$35</span>
+                            </div>
+                            <div class="deal">
+                                <span class="deal-name">Brake Check</span>
+                                <span class="deal-price">$50</span>
+                            </div>
+                        </div>
+                        <button class="btn-book">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Model Section -->
+    <section class="business-model">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Business Model</h2>
+                <p>Transparent and customer-focused approach</p>
+            </div>
+            <div class="model-stages">
+                <div class="stage">
+                    <div class="stage-header">
+                        <div class="stage-number">1</div>
+                        <h3>First Stage - Free Platform</h3>
+                    </div>
+                    <p>Free for everyone for 6 months until we have enough subscribers. Vendors can advertise their shops and provide daily deals (3 deals per day). Customers book deals without paying upfront - direct payment to vendors.</p>
+                    <ul>
+                        <li>Vendor registration and shop listing</li>
+                        <li>Daily deal management (3 deals per vendor)</li>
+                        <li>Booking system without payment processing</li>
+                        <li>Focus on auto wash and auto service categories</li>
+                        <li>South Australia only</li>
+                    </ul>
+                </div>
+                <div class="stage">
+                    <div class="stage-header">
+                        <div class="stage-number">2</div>
+                        <h3>Second Stage - Subscription & Commission</h3>
+                    </div>
+                    <p>Monthly subscription model with booking fees and commission structure when the platform gains popularity and user base.</p>
+                    <ul>
+                        <li>Monthly subscription plans</li>
+                        <li>Booking fees</li>
+                        <li>Commission on transactions</li>
+                        <li>Enhanced features and analytics</li>
+                    </ul>
+                </div>
+                <div class="stage">
+                    <div class="stage-header">
+                        <div class="stage-number">3</div>
+                        <h3>Third Stage - Marketplace</h3>
+                    </div>
+                    <p>Launch of marketplace where vendors can sell auto products alongside services.</p>
+                    <ul>
+                        <li>Product marketplace</li>
+                        <li>Inventory management</li>
+                        <li>Product reviews and ratings</li>
+                        <li>Integrated shopping experience</li>
+                    </ul>
+                </div>
+                <div class="stage">
+                    <div class="stage-header">
+                        <div class="stage-number">4</div>
+                        <h3>Fourth Stage - Expansion</h3>
+                    </div>
+                    <p>Expand to other states after completing all categories in South Australia.</p>
+                    <ul>
+                        <li>Geographic expansion</li>
+                        <li>New service categories</li>
+                        <li>Multi-state operations</li>
+                        <li>Scaled infrastructure</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="registration">
+        <div class="container">
+            <div class="section-header">
+                <h2>Join ServiceHub</h2>
+                <p>Choose your path to success</p>
+            </div>
+            <div class="registration-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="customer">Customer Registration</button>
+                    <button class="tab-btn" data-tab="vendor">Vendor Registration</button>
+                </div>
+                <div class="tab-content">
+                    <div id="customer" class="tab-pane active">
+                        <form class="registration-form">
+                            <div class="form-group">
+                                <label>Full Name</label>
+                                <input type="text" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone</label>
+                                <input type="tel" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Location</label>
+                                <select required>
+                                    <option value="">Select your location</option>
+                                    <option value="adelaide">Adelaide</option>
+                                    <option value="north-adelaide">North Adelaide</option>
+                                    <option value="south-adelaide">South Adelaide</option>
+                                    <option value="east-adelaide">East Adelaide</option>
+                                    <option value="west-adelaide">West Adelaide</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Password</label>
+                                <input type="password" placeholder="Create a password" required>
+                            </div>
+                            <button type="submit" class="btn-register-submit">Create Customer Account</button>
+                        </form>
+                    </div>
+                    <div id="vendor" class="tab-pane">
+                        <form class="registration-form">
+                            <div class="form-group">
+                                <label>Business Name</label>
+                                <input type="text" placeholder="Enter your business name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Business Owner Name</label>
+                                <input type="text" placeholder="Enter owner's full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Business Email</label>
+                                <input type="email" placeholder="Enter business email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Business Phone</label>
+                                <input type="tel" placeholder="Enter business phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Business Address</label>
+                                <input type="text" placeholder="Enter business address" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Service Category</label>
+                                <select required>
+                                    <option value="">Select service category</option>
+                                    <option value="auto-wash">Auto Wash & Detailing</option>
+                                    <option value="auto-service">Auto Service & Repair</option>
+                                    <option value="tire-services">Tire Services</option>
+                                    <option value="fuel-lpg">Fuel & LPG Services</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Business Description</label>
+                                <textarea placeholder="Describe your business and services" rows="4" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>Password</label>
+                                <input type="password" placeholder="Create a password" required>
+                            </div>
+                            <button type="submit" class="btn-register-submit">Create Vendor Account</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Platform Features</h2>
+                <p>Everything you need for seamless service booking</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App</h3>
+                    <p>Native mobile applications for iOS and Android with full booking functionality</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Smart Booking</h3>
+                    <p>Intelligent scheduling system with real-time availability and instant confirmations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Comprehensive insights for vendors to track performance and customer engagement</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bell"></i>
+                    </div>
+                    <h3>Smart Notifications</h3>
+                    <p>Automated reminders, booking confirmations, and deal alerts via SMS and email</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Vendor Verification</h3>
+                    <p>Rigorous verification process ensuring only qualified and trustworthy vendors</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Review System</h3>
+                    <p>Transparent rating and review system for quality assurance and trust building</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p>Have questions? We'd love to hear from you</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>South Australia, Australia</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@servicehub.com.au</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+61 8 1234 5678</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Your message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-contact-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-tools"></i>
+                        <span>ServiceHub</span>
+                    </div>
+                    <p>Connecting South Australia with the best auto service providers. Quality, reliability, and convenience at your fingertips.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#vendors">Vendors</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Auto Wash</a></li>
+                        <li><a href="#">Auto Service</a></li>
+                        <li><a href="#">Tire Services</a></li>
+                        <li><a href="#">Fuel & LPG</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Vendor Support</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ServiceHub. All rights reserved. | South Australia's Premier Auto Service Platform</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enhanced Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+    
+    <script>
+        // Initialize AOS (Animate On Scroll)
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+        
+        // GSAP Animations
+        gsap.registerPlugin(ScrollTrigger);
+        
+        // Hero Title Animation
+        gsap.from('.hero-title .title-line', {
+            duration: 1,
+            y: 100,
+            opacity: 0,
+            stagger: 0.2,
+            ease: 'power3.out'
+        });
+        
+        // Floating Shapes Animation
+        gsap.to('.floating-shape', {
+            y: -20,
+            rotation: 360,
+            duration: 20,
+            repeat: -1,
+            ease: 'none',
+            stagger: 0.5
+        });
+        
+        // Counter Animation
+        const counters = document.querySelectorAll('[data-count]');
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-count'));
+            const increment = target / 100;
+            
+            ScrollTrigger.create({
+                trigger: counter,
+                start: 'top 80%',
+                onEnter: () => {
+                    let current = 0;
+                    const updateCounter = () => {
+                        if (current < target) {
+                            current += increment;
+                            counter.textContent = Math.ceil(current);
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.textContent = target;
+                        }
+                    };
+                    updateCounter();
+                }
+            });
+        });
+        
+        // Parallax Effect
+        gsap.to('.hero-bg-animation', {
+            yPercent: -50,
+            ease: 'none',
+            scrollTrigger: {
+                trigger: '.hero',
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: true
+            }
+        });
+    </script>
+</body>
+</html>
